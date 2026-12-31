@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: false;
+}
+@plugin "daisyui/theme" {
+  name: "bechedaw";
+  default: true;
+  --color-base-100: #faf7f2;
+  --color-base-200: #f1ece3;
+  --color-base-300: #e3dccf;
+  --color-base-content: #1f2933;
+  --color-primary: #0f5c55;
+  --color-primary-content: #ffffff;
+  --color-secondary: #e8772e;
+  --color-secondary-content: #1f2933;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+}
+html { scroll-behavior: smooth; }
