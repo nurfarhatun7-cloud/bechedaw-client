@@ -23,9 +23,9 @@ To give people one trusted, searchable place to buy and sell used products, with
 ## Test accounts
 | Role | Email | Password |
 |---|---|---|
-| Admin | ADMIN_EMAIL | ADMIN_PASSWORD |
-| Seller | SELLER_EMAIL | SELLER_PASSWORD |
-| Buyer | BUYER_EMAIL | BUYER_PASSWORD |
+| Admin | admin2@bechedaw.com | Bechedaw@Admin2026 |
+| Seller | seller@bechedaw.com | Bechedaw@Seller2027 |
+| Buyer | buyer@bechedaw.com | Bechedaw@Buyer2027 |
 
 ## npm packages
 - Client: next, react, react-dom, tailwindcss, daisyui, better-auth, mongodb, typescript
